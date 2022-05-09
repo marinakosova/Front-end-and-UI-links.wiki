@@ -8,4 +8,4 @@
 # UX
 [How To Become A UX Designer (2022 Guide)](https://www.youtube.com/watch?v=1PHnzrhAnfw)
 
-[ Отключение звука (m)    4:18 / 12:51  • Let's build your first wireframe   #UXDesign #Wireframe #WireframingTutorial How To Create Your First Wireframe](https://www.youtube.com/watch?v=qpH7-KFWZRI)
+[How To Create Your First Wireframe](https://www.youtube.com/watch?v=qpH7-KFWZRI)
