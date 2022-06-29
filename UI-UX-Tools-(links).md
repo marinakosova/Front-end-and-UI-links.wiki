@@ -5,6 +5,8 @@
 
 [How to Use Figma to Design Websites](https://www-freecodecamp-org.cdn.ampproject.org/c/s/www.freecodecamp.org/news/how-to-use-figma-to-design-websites/amp/)
 
+[User Interface Design patterns](https://ui-patterns.com/)
+
 # UX
 [How To Become A UX Designer (2022 Guide)](https://www.youtube.com/watch?v=1PHnzrhAnfw)
 
