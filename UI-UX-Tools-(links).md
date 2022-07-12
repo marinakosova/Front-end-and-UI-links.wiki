@@ -7,6 +7,8 @@
 
 [User Interface Design patterns](https://ui-patterns.com/)
 
+[Layout generator](https://codepen.io/jipdev/full/ZEJOWjP)
+
 # UX
 [How To Become A UX Designer (2022 Guide)](https://www.youtube.com/watch?v=1PHnzrhAnfw)
 
