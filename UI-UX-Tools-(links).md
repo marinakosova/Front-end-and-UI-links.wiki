@@ -10,6 +10,15 @@
 [Layout generator](https://codepen.io/jipdev/full/ZEJOWjP)
 
 # UX
+
+[Google UX Desgin Certificate Mindmap and Notes (from student)](https://www.figma.com/file/bJmFKCpuB5yrNtJvI1uVZa/Google-UX-Desgin-Certificate-Mindmap-and-Notes-(Copy)?node-id=0%3A1)
+
+[UX Study Group fb](https://www.facebook.com/groups/googleuxdesigncertificatestudygroup/)
+
+[Portfolio and Notes in Notion](https://www.notion.so/Getting-Started-680b724bae0845b79c5199a599752dec) 
+
+[Google’s UX Design Course ultimate guide and review](https://uxplanet.org/googles-ux-design-course-ultimate-guide-and-review-fe7447158ebf)
+
 [How To Become A UX Designer (2022 Guide)](https://www.youtube.com/watch?v=1PHnzrhAnfw)
 
 [How To Create Your First Wireframe](https://www.youtube.com/watch?v=qpH7-KFWZRI)
